@@ -1,5 +1,4 @@
 set -a p ~/bin
-set -a p ~/zig-linux-x86_64-0.12.0
 set -a p /usr/local/go/bin
 set -a p ~/go/bin
 set -a p ~/.cargo/bin

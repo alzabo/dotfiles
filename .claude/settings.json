@@ -1,8 +1,4 @@
 {
-  "enabledPlugins": {
-    "gopls-lsp@claude-plugins-official": true
-  },
-  "model": "opus",
   "permissions": {
     "allow": [
       "Bash(git status:*)",
@@ -57,5 +53,10 @@
       "Bash(just --show:*)",
       "Bash(make -n:*)"
     ]
-  }
+  },
+  "model": "opus",
+  "enabledPlugins": {
+    "gopls-lsp@claude-plugins-official": true
+  },
+  "tui": "fullscreen"
 }
